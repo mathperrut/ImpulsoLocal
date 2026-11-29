@@ -673,7 +673,7 @@ nav {
 
 .plan-features {
   list-style: none;
-  margin-bottom: 10px;
+  margin-bottom: 25px;
 }
 
 .plan-features li {
@@ -688,30 +688,6 @@ nav {
 
 .plan-features li .icon {
   color: #2E7D32;
-}
-
-/* a lista extra fica escondida ate clicar em "ver todos" */
-.extra {
-  display: none;
-}
-
-.extra.aberto {
-  display: block;
-}
-
-.btn-ver-mais {
-  display: flex;
-  align-items: center;
-  gap: 5px;
-  padding: 5px 0;
-  margin-bottom: 25px;
-  border: none;
-  background-color: transparent;
-  font-family: inherit;
-  font-size: 15px;
-  font-weight: bold;
-  color: #FF7A00;
-  cursor: pointer;
 }
 
 .btn-plan {
