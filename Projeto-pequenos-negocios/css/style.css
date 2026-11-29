@@ -1,5 +1,10 @@
 /* ImpulsoLocal - estilo de todas as páginas */
 
+/* paleta do manual de identidade visual:
+   azul marinho #0D1B3D (principal), laranja #FF7A00 (destaque),
+   violeta #7C3AED (apoio, uso pontual), branco #FFFFFF e cinza claro #F2F4F8
+   fontes: Montserrat nos títulos e Inter nos textos */
+
 * {
   margin: 0;
   padding: 0;
@@ -7,7 +12,7 @@
 }
 
 body {
-  font-family: 'Segoe UI', Arial, sans-serif;
+  font-family: 'Inter', Arial, sans-serif;
   font-size: 18px;
   line-height: 1.6;
   color: #222222;
@@ -16,6 +21,15 @@ body {
 
 a {
   color: #0D1B3D;
+}
+
+/* todos os títulos usam Montserrat */
+h1,
+h2,
+h3,
+.logo,
+.plan-price {
+  font-family: 'Montserrat', Arial, sans-serif;
 }
 
 .container {
@@ -46,7 +60,7 @@ section {
 }
 
 .bg-cinza {
-  background-color: #F8F8F8;
+  background-color: #F2F4F8;
 }
 
 .bg-azul {
@@ -89,14 +103,14 @@ section {
 }
 
 .btn-primary:hover {
-  background-color: #FF7A00;
-  border-color: #FF7A00;
+  background-color: #E06B00;
+  border-color: #E06B00;
 }
 
 .btn-secondary {
   background-color: transparent;
   color: #ffffff;
-  border: 2px solid #8a8a99;
+  border: 2px solid #ffffff;
 }
 
 .btn-secondary:hover {
@@ -118,7 +132,7 @@ section {
 
 /* cabeçalho das páginas internas */
 .page-header {
-  background-color: #16213E;
+  background-color: #0D1B3D;
   color: #ffffff;
   text-align: center;
   padding: 60px 25px 55px;
@@ -153,6 +167,7 @@ section {
 /* menu */
 nav {
   background-color: #0D1B3D;
+  border-bottom: 1px solid #16264F;
 }
 
 .nav-inner {
@@ -166,10 +181,17 @@ nav {
 }
 
 .logo {
-  font-size: 24px;
+  display: flex;
+  align-items: center;
+  font-size: 28px;
   font-weight: bold;
   color: #ffffff;
   text-decoration: none;
+}
+
+.logo img {
+  width: 56px;
+  margin-right: 10px;
 }
 
 .logo span {
@@ -204,13 +226,13 @@ nav {
   background-color: #FF7A00;
   color: #ffffff;
   padding: 8px 20px;
-  border-radius: 8px;
+  border-radius: 12px;
   border-bottom: none;
   font-weight: bold;
 }
 
 .nav-links .nav-cta:hover {
-  background-color: #FF7A00;
+  background-color: #E06B00;
   color: #ffffff;
 }
 
@@ -228,7 +250,7 @@ nav {
 
 /* home: hero */
 .hero {
-  background-color: #16213E;
+  background-color: #0D1B3D;
   color: #ffffff;
   text-align: center;
   padding: 100px 25px 90px;
@@ -281,7 +303,7 @@ nav {
 }
 
 .stat span {
-  font-size: 15px;
+  font-size: 16px;
   font-weight: bold;
 }
 
@@ -294,7 +316,7 @@ nav {
 }
 
 .step-card {
-  padding: 35px 25px;
+  padding: 30px;
   text-align: center;
   background-color: #ffffff;
   border: 1px solid #e3e3e3;
@@ -303,8 +325,8 @@ nav {
 }
 
 .step-num {
-  width: 48px;
-  height: 48px;
+  width: 54px;
+  height: 54px;
   margin: 0 auto 18px;
   display: flex;
   justify-content: center;
@@ -317,13 +339,13 @@ nav {
 }
 
 .step-card h3 {
-  font-size: 19px;
+  font-size: 20px;
   margin-bottom: 8px;
   color: #0D1B3D;
 }
 
 .step-card p {
-  font-size: 16px;
+  font-size: 17px;
   color: #555555;
 }
 
@@ -355,8 +377,8 @@ nav {
 
 .audience-item .icon {
   display: block;
-  width: 40px;
-  height: 40px;
+  width: 28px;
+  height: 28px;
   margin: 0 auto 10px;
   color: #FF7A00;
 }
@@ -370,20 +392,20 @@ nav {
 }
 
 .preview-card {
-  padding: 35px;
+  padding: 30px;
   text-align: left;
   border: 1px solid #0D1B3D;
   border-radius: 12px;
 }
 
 .preview-card h3 {
-  font-size: 21px;
+  font-size: 20px;
   color: #0D1B3D;
   margin-bottom: 10px;
 }
 
 .preview-card p {
-  font-size: 16px;
+  font-size: 17px;
   color: #555555;
   margin-bottom: 20px;
 }
@@ -401,7 +423,7 @@ nav {
   display: flex;
   flex-direction: column;
   padding: 30px;
-  background-color: #25253a;
+  background-color: #16264F;
   border: 1px solid #FF7A00;
   border-radius: 12px;
 }
@@ -475,8 +497,8 @@ nav {
 }
 
 .cta-section .btn-primary:hover {
-  background-color: #0a0a1a;
-  border-color: #0a0a1a;
+  background-color: #16264F;
+  border-color: #16264F;
 }
 
 /* servicos */
@@ -506,24 +528,24 @@ nav {
   display: flex;
   justify-content: center;
   align-items: center;
-  border-radius: 10px;
+  border-radius: 12px;
   background-color: #FFEDE6;
   color: #FF7A00;
 }
 
 .service-icon .icon {
-  width: 27px;
-  height: 27px;
+  width: 28px;
+  height: 28px;
 }
 
 .service-card h3 {
-  font-size: 19px;
+  font-size: 20px;
   color: #0D1B3D;
   margin-bottom: 8px;
 }
 
 .service-card p {
-  font-size: 16px;
+  font-size: 17px;
   color: #555555;
 }
 
@@ -587,14 +609,14 @@ nav {
 .plan-card {
   flex: 1 1 290px;
   max-width: 360px;
-  padding: 35px 30px;
+  padding: 30px;
   background-color: #ffffff;
   border: 2px solid #e3e3e3;
   border-radius: 12px;
 }
 
 .plan-card.destaque {
-  border-color: #FF7A00;
+  border-color: #7C3AED;
 }
 
 .plan-badge {
@@ -604,12 +626,12 @@ nav {
   border-radius: 20px;
   font-size: 13px;
   font-weight: bold;
-  background-color: #0D1B3D;
+  background-color: #7C3AED;
   color: #ffffff;
 }
 
 .plan-name {
-  font-size: 21px;
+  font-size: 24px;
   color: #0D1B3D;
 }
 
@@ -626,7 +648,7 @@ nav {
 
 .plan-price {
   margin-top: 12px;
-  font-size: 38px;
+  font-size: 42px;
   font-weight: bold;
   line-height: 1.2;
   color: #0D1B3D;
@@ -645,7 +667,7 @@ nav {
 
 .plan-desc {
   margin: 14px 0 18px;
-  font-size: 16px;
+  font-size: 17px;
   color: #555555;
 }
 
@@ -658,8 +680,8 @@ nav {
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 7px 0;
-  font-size: 16px;
+  padding: 8px 0;
+  font-size: 17px;
   color: #333333;
   border-bottom: 1px solid #f0f0f0;
 }
@@ -806,8 +828,8 @@ nav {
 
 .form-group label {
   display: block;
-  margin-bottom: 6px;
-  font-size: 15px;
+  margin-bottom: 8px;
+  font-size: 16px;
   font-weight: bold;
   color: #0D1B3D;
 }
@@ -952,7 +974,7 @@ footer a {
 }
 
 footer a:hover {
-  color: #FF6B35;
+  color: #FF7A00;
 }
 
 .footer-links {
@@ -999,6 +1021,14 @@ footer a:hover {
 @media (max-width: 768px) {
   .nav-inner {
     flex-wrap: wrap;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
+  .logo img {
+    width: 42px;
   }
 
   /* mostra o botao e esconde os links */
