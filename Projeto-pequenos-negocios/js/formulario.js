@@ -74,6 +74,38 @@ function atualizarContador() {
 }
 campos.meta.addEventListener('input', atualizarContador);
 
+// Busca o nome da empresa quando o usuário preenche o campo CNPJ
+const dicaCnpj = document.getElementById('dica-cnpj');
+const DICA_PADRAO = dicaCnpj.textContent;
+
+async function buscarCnpj() {
+  const digitado = campos.cnpj.value;
+  dicaCnpj.textContent = DICA_PADRAO;
+  if (!cnpjValido(digitado)) return;
+
+  dicaCnpj.textContent = 'Consultando CNPJ...';
+  try {
+    const numeros = digitado.replace(/\D/g, '');
+    const resposta = await fetch(`https://brasilapi.com.br/api/cnpj/v1/${numeros}`);
+    if (!resposta.ok) throw new Error(`HTTP ${resposta.status}`);
+    const dados = await resposta.json();
+
+    if (campos.cnpj.value !== digitado) return; // o usuário mudou o número
+
+    const nome = dados.nome_fantasia || dados.razao_social;
+    if (nome && !campos.empresa.value.trim()) {
+      campos.empresa.value = nome; // não sobrescreve o que já foi digitado
+      validarCampo('empresa');
+    }
+    dicaCnpj.textContent = `Encontrado: ${nome} (${dados.descricao_situacao_cadastral})`;
+  } catch (erro) {
+    if (campos.cnpj.value !== digitado) return;
+    dicaCnpj.textContent = 'Não foi possível consultar agora. Você pode preencher manualmente.';
+  }
+}
+
+campos.cnpj.addEventListener('blur', buscarCnpj);
+
 /*  2. Regras de validação 
    Cada função recebe o valor e devolve:
    - '' (texto vazio) se estiver tudo certo
