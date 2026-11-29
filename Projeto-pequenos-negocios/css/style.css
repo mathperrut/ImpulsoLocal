@@ -72,10 +72,13 @@ section {
   color: #ffffff;
 }
 
-/* icones (emojis e simbolos de texto) */
+/* icones em svg */
 .icon {
-  font-size: 18px;
-  line-height: 1;
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
   flex-shrink: 0;
 }
 
@@ -374,7 +377,8 @@ nav {
 
 .audience-item .icon {
   display: block;
-  font-size: 28px;
+  width: 28px;
+  height: 28px;
   margin: 0 auto 10px;
   color: #FF7A00;
 }
@@ -530,7 +534,8 @@ nav {
 }
 
 .service-icon .icon {
-  font-size: 28px;
+  width: 28px;
+  height: 28px;
 }
 
 .service-card h3 {
@@ -724,7 +729,8 @@ nav {
 }
 
 .contact-item .icon {
-  font-size: 22px;
+  width: 22px;
+  height: 22px;
   color: #C2410C;
 }
 
@@ -903,7 +909,8 @@ nav {
 }
 
 .success-icon .icon {
-  font-size: 34px;
+  width: 34px;
+  height: 34px;
 }
 
 .form-success h2 {
@@ -982,7 +989,8 @@ footer a:hover {
 }
 
 .whatsapp-float .icon {
-  font-size: 24px;
+  width: 24px;
+  height: 24px;
 }
 
 /* tablet */
