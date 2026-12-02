@@ -23,14 +23,3 @@ function mostrarPrecos(tipo) {
 botoesCobranca.forEach((btn) => {
   btn.addEventListener('click', () => mostrarPrecos(btn.dataset.cobranca));
 });
-
-// botão "ver todos os recursos": mostra ou esconde a lista .extra
-document.querySelectorAll('.btn-ver-mais').forEach((btn) => {
-  btn.addEventListener('click', () => {
-    const lista = document.getElementById(btn.getAttribute('aria-controls'));
-    const aberto = lista.classList.toggle('aberto');
-
-    btn.setAttribute('aria-expanded', String(aberto));
-    btn.querySelector('span').textContent = aberto ? 'Mostrar menos' : 'Ver todos os recursos';
-  });
-});
